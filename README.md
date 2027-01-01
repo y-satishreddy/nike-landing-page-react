@@ -1,6 +1,9 @@
-# Nike Landing Page — React & Tailwind CSS
+﻿# Nike Landing Page â€” React & Tailwind CSS
 
 Responsive **Nike** landing-page layout prototype / wireframe built with **React 19**, **Vite 6**, and **Tailwind CSS v4** (section scaffolding for navigation and hero bands).
+
+
+**Live Demo:** https://y-satishreddy.github.io/nike-landing-page-react/
 
 ## Screenshots
 
